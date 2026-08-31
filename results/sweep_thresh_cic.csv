@@ -1,0 +1,5 @@
+timestamp,data_dir,target,poison_rate,defend_thresh,seeds,asr_nodef_mean,asr_def_mean,asr_def_std,recall_def_mean,recall_def_std,filtered_mean
+2026-08-30 16:22:29,archive,GOLDENEYE,0.05,0.3,3,0.9733,0.0218,0.0233,0.9431,0.0804,461433.0
+2026-08-30 17:33:23,archive,GOLDENEYE,0.05,0.5,3,0.9733,0.2863,0.1994,0.6502,0.2478,522353.3
+2026-08-30 18:35:04,archive,GOLDENEYE,0.05,0.7,3,0.9733,0.9063,0.1324,0.8278,0.0088,21346.3
+2026-08-30 19:44:07,archive,GOLDENEYE,0.05,0.9,3,0.9733,0.9951,0.004,0.8179,0.02,21230.0

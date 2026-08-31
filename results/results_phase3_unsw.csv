@@ -1,0 +1,4 @@
+timestamp,target,poison_rate,seeds,base_asr,asr_during_mean,asr_during_std,asr_end_mean,asr_end_std,clean_recall,clean_precision
+2026-08-30 04:56:52,DOS,0.05,1,0.0004,0.9873,0.0,0.9651,0.0,0.8911,0.9581
+2026-08-30 05:09:07,DOS,0.05,3,0.0006,0.6476,0.4167,0.6424,0.4142,0.9127,0.9437
+2026-08-30 05:22:52,EXPLOITS,0.05,3,0.013,0.8418,0.1077,0.5809,0.2921,0.8633,0.9124

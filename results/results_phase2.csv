@@ -1,0 +1,4 @@
+timestamp,data_dir,simulate_drift,max_rows,drifts,label_budget,recall_noadapt,f1_noadapt,recall_adapt,f1_adapt,recall_recovery
+2026-08-29 06:07:27,archive,False,20000,0,0.2,0.0,0.0,0.0,0.0,0.0
+2026-08-29 06:20:23,archive,False,,481,0.2,0.6999,0.6906,0.8558,0.8474,0.1559
+2026-08-29 06:40:00,archive,False,,233,0.2,0.5293,0.6491,0.9353,0.8749,0.4061

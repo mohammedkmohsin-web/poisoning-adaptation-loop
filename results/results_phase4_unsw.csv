@@ -1,0 +1,2 @@
+timestamp,target,poison_rate,defend_thresh,seeds,asr_nodef_mean,asr_nodef_std,asr_def_mean,asr_def_std,asr_reduction,recall_nodef,recall_def
+2026-08-30 05:38:19,EXPLOITS,0.05,0.8,3,0.9966,0.0003,0.1234,0.1738,0.8732,0.8701,0.9994

@@ -1,0 +1,5 @@
+timestamp,data_dir,target,poison_rate,defend_thresh,seeds,asr_nodef_mean,asr_def_mean,asr_def_std,recall_def_mean,recall_def_std,filtered_mean
+2026-08-30 19:52:27,unsw,EXPLOITS,0.05,0.3,3,0.9975,0.0,0.0,0.9999,0.0001,3594.7
+2026-08-30 20:00:46,unsw,EXPLOITS,0.05,0.5,3,0.9975,0.1054,0.149,0.9998,0.0002,2921.7
+2026-08-30 20:12:22,unsw,EXPLOITS,0.05,0.7,3,0.9975,0.7844,0.3,0.7829,0.1554,11415.0
+2026-08-30 20:25:08,unsw,EXPLOITS,0.05,0.9,3,0.9975,0.9824,0.0188,0.9102,0.0259,11673.7

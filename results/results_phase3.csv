@@ -1,0 +1,3 @@
+timestamp,target,poison_rate,seeds,base_asr,asr_during_mean,asr_during_std,asr_end_mean,asr_end_std,clean_recall,clean_precision
+2026-08-30 00:20:39,HULK,0.05,3,0.0892,0.556,0.3135,0.2776,0.1542,0.9274,0.7538
+2026-08-30 01:30:27,GOLDENEYE,0.05,3,0.0021,0.9812,0.0009,0.243,0.1614,0.8261,0.8411

@@ -1,0 +1,5 @@
+﻿timestamp,split,balanced_replay,fn_penalty,precision,recall,f1,accuracy,TN,FP,FN,TP,note
+2026-08-29,temporal,0,10,0.386,0.732,0.506,0.953,256698,10685,2459,6721,drift_hurts
+2026-08-29,stratified,0,10,0.988,0.650,0.785,0.870,175107,767,35210,65479,clean_low_recall
+2026-08-29,stratified,0,20,0.965,0.671,0.791,0.871,173445,2429,33178,67511,higher_penalty
+2026-08-29,stratified,1,10,0.941,0.969,0.955,0.967,169718,6156,3092,97597,BASELINE_adopted
